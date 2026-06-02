@@ -1,1 +1,55 @@
+/* Basic input styles used by tests */
+.input-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+}
+
+.input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font: inherit;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.input-error {
+  border-color: #dc2626 !important;
+}
+
+.input-error-message {
+  color: #dc2626;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.input-disabled,
+.input[disabled] {
+  background: #f9fafb;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.input-icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.input-icon.left {
+  margin-right: -0.5rem;
+}
+
+.input-icon.right {
+  margin-left: -0.5rem;
+}
+
+.input-wrapper-disabled {
+  opacity: 0.9;
+}
 /* Add Input styles here */
